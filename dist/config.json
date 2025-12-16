@@ -1,0 +1,23 @@
+{
+  "role_title": "Senior .NET Backend Engineer",
+  "required_skills": ["C#", ".NET Core", "SQL Server", "Entity Framework", "REST APIs"],
+  "optional_skills": ["Azure", "Docker", "Kubernetes", "Redis", "Microservices", "CI/CD"],
+  "synonyms": {
+    "C#": ["C Sharp", "C-Sharp"],
+    ".NET Core": [".NET", "ASP.NET Core", ".NET 6", ".NET 7"],
+    "Entity Framework": ["EF", "EF Core"],
+    "REST APIs": ["Web API", "HTTP API", "RESTful"],
+    "SQL Server": ["MSSQL", "T-SQL", "Microsoft SQL Server"]
+  },
+  "thresholds": {
+    "min_required_coverage": 0.6,
+    "min_total_score": 60,
+    "min_years_experience": 4
+  },
+  "weights": {
+    "required_skill": 12,
+    "optional_skill": 5,
+    "years_experience_per_year": 4,
+    "text_similarity": 20
+   }
+}
